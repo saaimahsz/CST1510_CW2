@@ -8,3 +8,11 @@ DATA/app.db
 DATA/users.txt
 .streamlit/secrets.toml
 practice/
+*.pyc
+.env.*
+*.env
+*.db
+users.txt
+example_users.txt
+example_users2.txt
+demo.txt
