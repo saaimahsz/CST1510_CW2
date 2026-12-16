@@ -29,6 +29,9 @@ def log_out():
     st.session_state["username"] = ""
     st.session_state["role"] = ""
 
+    # Clear AI conversation history to protect user privacy.
+    st.session_state.pop("chat", None)
+
 
 def require_login():
     """Protect pages that require authentication."""
