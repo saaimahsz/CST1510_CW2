@@ -10,10 +10,11 @@ from pathlib import Path
 import pandas as pd
 import requests
 
+from app_model.data_source import GitHubRepositorySource
 
 # --- Settings: GitHub repositories API ---
 
-URL = "https://api.github.com/orgs/python/repos"
+URL = "https://api.github.com/orgs/OWASP/repos"
 
 PARAMS = {"per_page": 100}
 
@@ -78,21 +79,21 @@ def tidy_table(df, rename, keep, must_have):
 # --- Main program ---
 
 def main():
-    data = get_data(URL, PARAMS)
+    source = GitHubRepositorySource(org="OWASP", per_page=100, timeout=15)
 
-    if data is None:
+    if not source.fetch():
         return
 
-    df = make_table(data, RECORDS_KEY)
-    df = tidy_table(df, RENAME, KEEP, MUST_HAVE)
+    try:
+        df = source.clean()
+        rows_saved = source.save_csv(RAW_FILE)
 
-    RAW_FILE.parent.mkdir(parents=True, exist_ok=True)
+        print("Rows saved:", rows_saved)
+        print("Columns:", list(df.columns))
+        print("Saved to:", RAW_FILE)
 
-    df.to_csv(RAW_FILE, index=False)
-
-    print("Rows saved:", len(df))
-    print("Columns:", list(df.columns))
-    print("Saved to:", RAW_FILE)
+    except (ValueError, OSError) as error:
+        print("Could not process repository data:", error)
 
 
 if __name__ == "__main__":

@@ -1,100 +1,101 @@
 name,description,language,stars,forks,open_issues,created_at,updated_at
-getpython3.com,getpython3.com page and resources.,CSS,46,15,8,2011-09-28T12:30:52Z,2026-09-07T02:12:33Z
-community-starter-kit,Collection of resources for Python community organizers,Python,52,23,3,2012-03-12T19:23:37Z,2026-09-09T01:53:00Z
-psf-docs,PSF Docs,Python,23,9,3,2012-05-06T14:19:20Z,2026-08-27T10:32:30Z
-historic-python-materials,Contains some old pages from python.org,Python,24,14,0,2012-05-11T16:15:38Z,2026-10-05T07:29:43Z
-psf-chef,Chef configuration and cookbooks for the Python Software Foundation,Ruby,47,34,1,2012-05-21T02:31:56Z,2026-08-27T10:32:28Z
-psfoutreach,PSF Outreach website,Shell,8,7,9,2012-08-31T15:19:30Z,2026-08-27T10:32:32Z
-pythondotorg,Source code for python.org,Python,1673,709,25,2012-10-08T16:00:15Z,2026-11-16T18:55:10Z
-mypy,Optional static typing for Python,Python,20725,3479,3254,2012-12-07T13:30:23Z,2026-11-17T19:12:53Z
-raspberryio,Source code for raspberry.io,Python,229,38,19,2013-01-11T21:29:18Z,2026-08-27T10:32:52Z
-pycon-code-of-conduct,pycon code of conduct,,118,91,7,2013-03-21T14:08:58Z,2026-11-03T12:50:59Z
-peps,Python Enhancement Proposals,reStructuredText,5038,1823,57,2013-10-08T13:27:12Z,2026-11-17T13:10:08Z
-psf-salt,PSF infrastructure configuration,Hurl,125,71,43,2014-08-22T22:49:43Z,2026-11-09T17:13:05Z
-docsbuild-scripts,Scripts for building the documentation on docs.python.org,Python,83,72,8,2014-09-01T19:29:17Z,2026-11-12T09:49:44Z
-planet,Configuration for Python planets,Python,144,203,37,2014-09-19T04:26:25Z,2026-11-02T09:37:27Z
-typing,Python static typing home. Hosts the documentation and a user help forum.,Python,1783,310,233,2014-09-29T16:54:42Z,2026-11-14T12:32:20Z
-speed.python.org,,HTML,15,2,0,2014-12-18T19:48:53Z,2026-08-27T10:32:54Z
-typeshed,"Collection of library stubs for Python, with static types",Python,5157,2148,440,2015-03-05T04:51:28Z,2026-11-16T20:45:31Z
-asyncio,asyncio historical repository,,1082,180,86,2015-04-10T16:41:54Z,2026-11-13T06:38:54Z
-buildbot,Fork of BuildBot formerly running on buildbot.python.org,Python,8,7,0,2015-08-17T16:56:20Z,2026-08-27T10:32:04Z
-psf-packages,Packages for the PSF infrastructure,HTML,9,4,1,2015-10-05T17:13:37Z,2026-08-27T10:32:31Z
-typed_ast,Modified fork of CPython's ast module that parses `# type:` comments,C,234,53,1,2016-02-16T22:40:09Z,2026-08-27T10:32:57Z
-the-knights-who-say-ni,CLA enforcement bot for Python organization projects,Python,86,34,0,2016-03-28T16:39:27Z,2026-09-18T23:32:31Z
-devinabox,Documentation and tools to help host a sprint on Python core development,Python,19,8,6,2016-05-08T20:03:52Z,2026-08-27T10:32:13Z
-pythontestdotnet,source of pythontest.net (resources used for Python test suite),HTML,15,11,0,2016-06-02T21:42:55Z,2026-09-16T15:41:23Z
-pythonineducation.org,The pythonineducation.org website,HTML,33,27,9,2016-06-15T18:10:10Z,2026-08-27T10:32:51Z
-tlsproxy,,Python,10,8,0,2016-06-18T16:26:09Z,2026-08-27T10:32:56Z
-devguide,The Python developer's guide,Python,2115,1091,124,2016-07-22T17:48:56Z,2026-11-15T11:16:45Z
-overload-sig,"Discussion about discussion overload, see https://mail.python.org/mm3/mailman3/lists/overload-sig@python.org/",,6,3,3,2016-08-17T14:22:49Z,2026-08-27T10:32:25Z
-pyperformance,Python Performance Benchmark Suite,Python,1044,212,82,2016-08-17T23:43:22Z,2026-11-14T20:44:32Z
-release-tools,Scripts for making (C)Python releases,Python,66,49,23,2016-09-05T18:25:11Z,2026-11-13T04:17:23Z
-core-workflow,Issue tracker for CPython's workflow,Python,103,58,9,2016-12-10T00:36:07Z,2026-11-14T20:45:28Z
-buildmaster-config,Configuration for buildbot.python.org,Python,61,63,10,2017-01-31T03:29:06Z,2026-11-12T15:56:11Z
-cpython,The Python programming language,Python,78497,36677,9315,2017-02-10T19:23:51Z,2026-11-18T00:38:17Z
-docker-bpo,Docker image for bugs.python.org,Python,15,15,2,2017-02-26T20:47:20Z,2026-08-27T10:32:14Z
-bedevere,A bot to help identify missing information for CPython pull requests,Python,141,68,15,2017-04-07T18:15:00Z,2026-11-13T19:47:57Z
-cpython-source-deps,Source for packages that the cpython build process depends on,,31,49,0,2017-05-22T17:20:29Z,2026-11-11T16:21:03Z
-cpython-bin-deps,Binaries that the cpython build process depends on,,31,37,0,2017-05-22T17:22:58Z,2026-08-27T10:32:10Z
-python-docs-fr,Mirroir de https://git.afpy.org/AFPy/python-docs-fr,Python,356,260,2,2017-05-22T20:40:58Z,2026-11-10T07:12:11Z
-python-docs-theme,Sphinx theme for Python documentation,CSS,90,81,12,2017-06-04T21:14:32Z,2026-11-04T21:24:32Z
-python-docs-hu,Hungarian Translation of the Python Documentation,,13,8,0,2017-06-11T13:32:05Z,2026-08-27T10:32:39Z
-python-docs-ja,Japanese Translation of the Python Documentation,Python,75,39,0,2017-06-11T13:33:21Z,2026-11-12T00:49:36Z
-python-docs-bn-in,Bengali Translation of the Python Documentation,Makefile,7,3,5,2017-06-11T13:34:47Z,2026-10-21T02:54:12Z
-python-docs-pt-br,Brazilian Portuguese translation of the Python Documentation,Python,166,44,18,2017-06-22T21:33:42Z,2026-11-07T22:29:41Z
-psf-infra-meta,Meta-repository for PSF backed or managed systems. Created mainly for the issue tracker :),,12,7,44,2017-06-23T02:32:37Z,2026-08-27T10:32:30Z
-consul-operator,A kubernetes operator for consul,Go,19,5,2,2017-08-05T21:57:14Z,2026-08-27T10:32:08Z
-redistributor-guide,Guidance & recommendations for anyone publishing their own binary builds of CPython,,9,3,1,2017-08-15T10:53:53Z,2026-08-27T10:32:53Z
-psf-community-resources,Short guides to PSF-related resources,,14,5,7,2017-08-17T16:27:10Z,2026-08-27T10:32:29Z
-miss-islington,🐍🍒⛏🤖 - A bot for backporting and merging CPython pull requests,Python,117,46,4,2017-09-05T17:06:04Z,2026-11-11T17:46:37Z
-bpo-builder,bugs.python.org builder image & other deployment artifacts,Python,8,4,5,2017-12-15T08:00:38Z,2026-08-27T10:32:03Z
-python-docs-ko,Korean translation of the Python documentation,,78,57,377,2018-01-12T13:07:00Z,2026-10-14T08:40:48Z
-python-dev-survey,Place for gathering feedback from the public on the Python Developers Survey,,12,2,12,2018-03-28T16:12:03Z,2026-08-27T10:32:35Z
-bugs.python.org,Meta-issue tracker for bugs.python.org,,13,6,4,2018-06-15T13:23:47Z,2026-08-27T10:32:04Z
-python-docs-zh-tw,Traditional Chinese (zh-tw) translation of the Python Documentation,Python,287,231,50,2018-06-24T06:19:52Z,2026-11-16T16:16:31Z
-blurb_it,`blurb add` over the internet,Python,35,24,8,2018-09-12T00:53:09Z,2026-11-01T04:16:46Z
-python-docs-zh-cn,Simplified Chinese translation of the Python documentation,,470,107,8,2018-10-22T13:03:51Z,2026-11-10T06:36:39Z
-mypy_extensions,Extensions for mypy,Python,157,42,8,2019-01-14T23:37:26Z,2026-11-15T07:46:19Z
-steering-council,Communications from the Steering Council,Makefile,183,36,11,2019-02-12T19:18:46Z,2026-11-15T11:56:49Z
-codespeed,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org,Python,41,22,12,2019-02-22T10:53:30Z,2026-11-11T00:01:59Z
-python-docs-it,Italian translation of the Python documentation.,,16,13,5,2019-04-21T15:55:34Z,2026-08-27T10:32:40Z
-python-docs-es,Spanish translation of the Python documentation.,Python,373,418,442,2019-05-06T15:33:13Z,2026-11-14T14:25:18Z
-cherry-picker,🐍🍒⛏ Utility script for backporting/cherry-picking CPython changes from master into one of the maintenance branches.,Python,66,53,16,2019-05-30T20:49:46Z,2026-11-12T15:23:01Z
-.github,Organization-wide GitHub settings,,15,35,3,2019-05-31T01:27:21Z,2026-09-07T18:43:54Z
-python-docs-id,Terjemahan Bahasa Indonesia untuk Dokumentasi Python,Python,82,28,5,2019-10-10T00:18:41Z,2026-11-12T01:21:30Z
-python-docs-pl,Polskie tłumaczenie dokumentacji Pythona,Python,60,17,6,2019-12-10T23:37:12Z,2026-11-11T22:22:55Z
-exceptiongroups,An early draft of a PEP around Exception Groups in Python,,23,3,2,2019-12-16T19:41:57Z,2026-08-27T10:32:17Z
-hugs.python.org,,,11,3,1,2020-02-02T19:09:38Z,2026-08-27T10:32:19Z
-tzdata,Python package wrapping the IANA time zone database,Python,124,27,7,2020-02-21T14:32:53Z,2026-11-15T08:26:15Z
-pythoncapi-compat,  The pythoncapi-compat project can be used to write a C extension supporting a wide range of Python versions with a single code base.,C++,112,43,0,2020-06-04T17:09:06Z,2026-11-04T22:03:42Z
-core-sprint,Repo for Virtual Core Dev Sprint 2020,Python,18,16,2,2020-08-07T20:19:04Z,2026-08-27T10:32:08Z
-importlib_resources,Backport of the importlib.resources module,Python,75,54,12,2020-10-21T21:02:58Z,2026-11-15T08:26:12Z
-importlib_metadata,Library to access metadata for Python packages,Python,143,105,13,2020-10-22T20:13:11Z,2026-11-15T07:46:18Z
-pootle-python-org-backup,,Python,6,5,0,2020-11-01T21:41:47Z,2026-08-27T10:32:27Z
-language-summit,Resources for the annual Python Language Summit,,9,2,0,2021-01-14T17:01:30Z,2026-09-07T18:44:51Z
-docs-community,Community management for documentation contributors and the Docs Workgroup,Makefile,55,29,21,2021-04-16T18:19:40Z,2026-11-15T11:15:16Z
-discord-bot,Discord Bot for Core Devs Discord server,Python,25,10,4,2021-07-24T05:21:05Z,2026-08-27T10:32:14Z
-python-docs-tr,Turkish Translation of the Python Documentation,Python,128,49,34,2021-12-18T13:34:26Z,2026-10-12T09:06:41Z
-typing_extensions,Backported and experimental type hints for Python,Python,596,154,19,2022-05-19T13:12:25Z,2026-11-16T06:56:35Z
-python-docs-uk,Ukrainian translation of the Python Documentation,Makefile,33,15,12,2022-06-16T22:26:58Z,2026-08-27T10:32:47Z
-bench_runner,Code for running pyperformance benchmarks on Github Action runners,Python,10,12,18,2023-06-21T19:07:30Z,2026-11-16T18:40:36Z
-typing-council,Decisions by the Python Typing Council,,57,3,5,2023-11-28T00:34:08Z,2026-10-15T14:13:32Z
-python-docs-ru,Russian Translation of the Python Docs,,21,6,1,2023-12-25T11:39:35Z,2026-11-03T12:45:57Z
-editorial-board,Communications of the Python Documentation Editorial Board,HTML,14,3,10,2024-01-08T23:57:46Z,2026-11-12T15:47:23Z
-python-docs-el,Greek Translation of the Python Documentation,Python,30,25,856,2024-03-14T12:05:47Z,2026-08-27T10:32:36Z
-blurb,Command-line tool to manage CPython Misc/NEWS.d entries,Python,23,16,4,2024-03-20T15:41:45Z,2026-11-08T20:49:57Z
-webhook-mailer,GitHub Webhooks -> Email,Python,4,4,0,2024-06-25T15:03:10Z,2026-08-27T10:33:00Z
-psrt-ghsa-bot,Bot which adds the PSRT GitHub team and CVE IDs to GitHub Security Advisories,Python,7,4,10,2024-06-27T20:31:00Z,2026-11-05T16:18:49Z
-cpython-devcontainers,Repository for devcontainers of CPython,Dockerfile,16,28,2,2024-09-23T17:42:22Z,2026-11-02T22:59:05Z
-python-docs-fa,Farsi (Persian) translation of the official Python documentation,Python,107,20,28,2025-02-10T00:01:14Z,2026-11-15T23:36:36Z
-python-docs-ro,O traducere în românește a documentației Python.,PowerShell,3,4,0,2025-03-04T12:45:13Z,2026-08-27T10:32:44Z
-pymanager,The Python Install Manager (for Windows),Python,376,82,23,2025-04-28T16:59:04Z,2026-11-17T08:20:24Z
-memory.python.org,A memory benchmarking and analysis tool for CPython development,Python,19,9,9,2025-06-21T21:12:24Z,2026-08-27T10:32:22Z
-python-docs-sv,Sweedish Translation of the Python Documentation,,2,1,0,2025-08-13T18:16:02Z,2026-08-27T10:32:45Z
-prebuilt-cpython,Repository for discussing/planning prebuilt binaries of CPython,Python,33,11,4,2025-10-13T18:18:24Z,2026-11-09T18:32:11Z
-library-fuzzers,"Fuzzer definitions, seed corpora and dictionaries to fuzz-test the stdlib",Python,7,11,19,2025-11-17T10:16:26Z,2026-11-05T08:14:41Z
-python-insider-blog,,Astro,32,14,12,2026-02-13T05:49:21Z,2026-11-10T22:07:19Z
-python-docs-pa,Punjabi (India) translation of the Python Documentation.,,6,4,11,2026-06-11T09:35:22Z,2026-11-12T20:26:41Z
-python-docs-de,German translation of the Python Documentation,Python,1,2,0,2026-09-08T17:28:15Z,2026-11-09T06:05:29Z
-turtle-translations,Translations of the docstrings of Python's 'turtle' module.,Python,2,2,2,2026-09-12T15:57:14Z,2026-10-17T23:04:04Z
-packaging-council,Public Records from the Python Packaging Council,,6,4,6,2026-09-18T19:40:04Z,2026-11-06T15:30:54Z
+EnDe,"Encoder, Decoder, Converter, Calculator, TU WAS DU WILLST .. for various codings used in the wild wide web",JavaScript,41,18,2,2009-07-12T19:48:11Z,2025-12-09T13:09:56Z
+OWASP-WebScarab,OWASP WebScarab,Java,614,221,1,2009-11-20T06:57:20Z,2026-11-15T07:45:06Z
+OWASP-Proxy,Owasp Proxy,Java,30,14,2,2009-11-20T14:03:22Z,2026-10-28T19:06:23Z
+passfault,OWASP Passfault evaluates passwords and enforces password policy in a completely different way.,JavaScript,180,87,28,2011-11-13T05:12:28Z,2026-09-14T00:18:18Z
+owasp-orizon,The Owasp Orizon Project is an open source tool to perform some static analysis over a source codebase. It's is focused over security and it supports multiple programming languages.,Java,8,5,0,2012-03-14T12:55:31Z,2026-10-28T19:06:20Z
+owasp-esapi-ruby,The Owasp Esapi Ruby is a port for outstanding release quality Owasp Esapi project to the Ruby programming language. The idea is to build a Ruby gem (the standard ruby library archive format) containing the Esapi concepts implemented in Ruby classes so people using Ruby in their Rails application can have security into them.,Ruby,4,2,0,2012-03-21T14:25:31Z,2023-03-30T21:40:54Z
+AppSensor-Handbook,OWASP AppSensor Handbook,,6,1,1,2012-11-29T07:45:47Z,2025-04-11T20:50:38Z
+O-Saft,O-Saft  - OWASP SSL advanced forensic tool,Perl,390,88,12,2012-12-20T23:03:58Z,2026-11-27T04:47:29Z
+OWASP-GoatDroid-Project,"OWASP GoatDroid is a fully functional and self-contained training environment for educating developers and testers on Android security. GoatDroid requires minimal dependencies and is ideal for both Android beginners as well as more advanced users. The project currently includes two applications: FourGoats, a location-based social network, and Herd Financial, a mobile banking application. There are also several feature that greatly simplify usage within a training environment or for absolute beginners who want a good introduction to working with the Android platform. Download the built version here: https://github.com/jackMannino/OWASP-GoatDroid-Project/downloads",Java,28,12,1,2013-01-25T02:31:03Z,2026-06-19T09:32:02Z
+SSVL,Simple Software Vulnerability Language (SSVL) ,,14,4,6,2013-01-28T17:34:15Z,2026-05-06T09:39:02Z
+railsgoat,A vulnerable version of Rails that follows the OWASP Top 10,HTML,929,862,5,2013-03-19T21:03:36Z,2026-12-16T11:09:51Z
+phpsec,OWASP PHP Security Project - THIS PROJECT IS INACTIVE AND MAY CONTAIN SECURITY FLAWS,,199,53,8,2013-05-18T11:26:53Z,2026-08-05T13:35:53Z
+WebGoat.NET,OWASP WebGoat.NET,C#,73,77,9,2013-06-04T09:15:27Z,2026-02-07T21:50:05Z
+SafeNuGet,MsBuild task to warn about insecure NuGet libraries,C#,96,18,10,2013-06-17T18:21:32Z,2025-12-09T13:11:43Z
+HTML5SlideTemplates,HTML 5 slide templates for OWASP presentations (beta),,6,2,1,2013-07-02T12:00:03Z,2025-04-11T20:54:43Z
+OWASP-Top-10,OWASP Top Ten,,47,12,1,2013-07-08T05:39:03Z,2026-10-28T19:06:28Z
+EJSF,Development of security framework based on Owasp Esapi for JSF2.0,HTML,11,115,1,2013-07-16T17:00:38Z,2025-12-09T13:11:49Z
+DotNet_ANSA,.NET ASP.NET Security Analyser - Consolidation of multiple ASP.NET OWASP tools,ASP,15,9,1,2013-07-18T16:02:32Z,2025-12-09T13:11:50Z
+rbac,"PHP-RBAC is an authorization library for PHP. It provides developers with NIST Level 2 Standard Role Based Access Control and more, in the fastest implementation yet.",PHP,433,138,59,2013-08-13T08:29:20Z,2026-11-19T19:01:49Z
+samm,SAMM stands for Software Assurance Maturity Model.,JavaScript,399,123,0,2013-08-16T09:35:35Z,2026-11-19T19:01:57Z
+WebGoat,This is a defunct code base. The project is located at: https://github.com/WebGoat,HTML,56,69,1,2013-08-19T11:14:42Z,2026-09-23T19:31:03Z
+OWASP-VWAD,:warning: This repo is no longer in use. Please refer to https://vwad.owasp.org,,881,221,1,2013-10-21T18:06:26Z,2026-12-08T03:08:48Z
+NodeGoat,The OWASP NodeGoat project provides an environment to learn how OWASP Top 10 security risks apply to web applications developed using Node.js and how to effectively address them.,HTML,2095,3347,121,2013-10-21T19:14:52Z,2026-12-17T01:16:18Z
+SecurityShepherd,Web and mobile application security training platform,Java,1474,540,152,2013-11-09T15:57:16Z,2026-12-18T02:48:12Z
+DevGuide,The OWASP Developer Guide,,2200,413,12,2013-11-22T15:42:22Z,2026-12-17T11:05:27Z
+AppSec-Browser-Bundle,"The OWASP AppSec Browser Bundle is an open source Linux based penetration testing browser bundle built over Mozilla Firefox. It comes pre-configured with security tools for spidering, advanced web searching, fingerprinting, anonymous browsing, web server scanning, fuzzing, report generating and more.",JavaScript,98,34,1,2013-12-24T08:58:00Z,2026-10-28T19:06:42Z
+NINJA-PingU,,Python,77,20,4,2014-01-02T17:35:14Z,2025-12-09T13:12:20Z
+Cuiaba,"OWASP Cuiaba, Brazil. A brilliant idea to have the entire chapter and their projects in github! Go Brazil!",CSS,4,2,1,2014-01-27T02:36:28Z,2025-04-11T18:48:20Z
+pysap,"pysap is an open source Python library that provides modules for crafting and sending packets using SAP's NI, Diag, Enqueue, Router, MS, SNC, IGS, RFC and HDB protocols.",Python,266,72,4,2014-03-26T15:37:07Z,2026-11-19T03:28:03Z
+RoR-and-Friends-Security-Guide,Owasp Ruby on Rails and Friends Security Guide,,8,1,0,2014-05-14T14:47:22Z,2025-04-11T20:54:17Z
+OWASP-Project-Metrics,OWASP Project Metrics,,6,3,12,2014-06-05T17:03:51Z,2025-04-11T18:58:17Z
+CodeReviewGuide,Repository for OWASP Code Review document,,17,5,4,2014-06-23T15:00:12Z,2025-09-08T19:48:24Z
+OWASP-Testing-Guide,OWASP Testing Guide,,114,38,1,2014-07-22T09:17:56Z,2026-11-09T12:48:43Z
+PHP-ESAPI,Migrated from code.google.com to a more active public repository.,PHP,62,24,10,2014-10-29T16:13:06Z,2026-09-28T10:58:54Z
+ASVS,Application Security Verification Standard,HTML,3910,878,114,2014-10-30T21:39:07Z,2026-12-18T02:29:15Z
+PureCaptcha,OWASp PureCaptcha project,PHP,25,19,2,2014-11-12T17:23:33Z,2026-06-23T10:03:33Z
+KBAPM,,,0,2,0,2014-12-03T20:54:00Z,2025-04-11T18:55:56Z
+Quick-Start-Guide,Repo for the OWASP Quick Start Guide,,11,5,6,2015-01-13T00:02:29Z,2026-03-09T07:14:44Z
+dev-pages,Developer Focused OWASP Pages,,2,5,1,2015-01-14T16:28:42Z,2023-09-08T16:53:49Z
+WebSpa,A Java web knocking tool for sending a single HTTP/S request to your web server in order to authorise the execution of a premeditated Operating System (O/S) command.,Java,15,6,0,2015-02-18T23:01:25Z,2025-12-09T13:14:02Z
+owasp-esapi-php,Automatically exported from code.google.com/p/owasp-esapi-php,PHP,5,3,19,2015-03-13T04:22:07Z,2023-11-28T00:29:21Z
+owasp-java-encoder,"Contextual output encoding for Java 8+: HTML, JavaScript, CSS, XML and URI components. Zero-dependency core with optional JSP and Jakarta adapters.",Java,552,134,0,2015-03-30T00:16:37Z,2026-12-08T11:50:21Z
+opensammbenchmark,Documents and code relating to the OpenSAMM benchmarking efforts,,3,1,0,2015-04-08T19:37:22Z,2025-04-11T20:57:10Z
+open-swamp,SWAMP open source,JavaScript,4,6,0,2015-04-13T20:34:23Z,2025-04-11T20:56:50Z
+json-sanitizer,"Given JSON-like content, The JSON Sanitizer converts it to valid JSON.",Java,221,57,0,2015-04-24T18:39:53Z,2026-11-26T13:30:55Z
+java-html-sanitizer,Takes third-party HTML and produces HTML that is safe to embed in your web application.  Fast and easy to configure.,Java,959,239,2,2015-04-27T16:26:27Z,2026-12-13T17:59:36Z
+Owbot,This is the OWASP Hubot (called OwBot),CoffeeScript,4,3,4,2015-05-17T14:22:45Z,2025-04-11T20:59:06Z
+ZSC,OWASP ZSC - Shellcode/Obfuscate Code Generator https://www.secologist.com/,Python,654,215,18,2015-05-18T11:08:39Z,2026-11-19T19:35:04Z
+vbscan,OWASP VBScan is a Black Box vBulletin Vulnerability Scanner,Perl,326,113,2,2015-06-09T06:05:26Z,2026-11-19T19:36:35Z
+glue,Application Security Automation,Ruby,529,110,73,2015-08-27T15:15:30Z,2026-12-04T23:26:15Z
+HoneySAP,HoneySAP: SAP Low-interaction research honeypot,Python,52,29,0,2015-11-17T19:58:05Z,2026-11-02T00:14:58Z
+ProjectReviews,OWASP Project Reviews,,4,2,0,2016-01-19T18:41:19Z,2025-04-11T19:09:16Z
+owasp-java-validator,,Java,9,6,0,2016-02-09T16:27:40Z,2025-04-11T20:59:54Z
+passfault-docker,Docker image base for OWASP passfault,,4,0,0,2016-03-19T18:23:50Z,2023-04-06T18:56:07Z
+passfault-docker-template,This is a template for customizing a passfault image with your own wordlists,,3,0,0,2016-03-20T03:43:40Z,2023-04-06T18:55:35Z
+Maturity-Models,Node application to help managing Maturity Models like the ones created by BSIMM and OpenSAMM,JavaScript,193,51,53,2016-04-29T08:57:31Z,2026-09-20T22:55:18Z
+Maturity-Models-QA,Repo of QA files of BSIMM site (i.e. browser automation and performance tests),CoffeeScript,3,2,0,2016-05-22T22:34:11Z,2025-04-11T21:17:23Z
+Vicnum-BasicCTF,"A rather basic (intentionally)  vulnerable Web application written in PHP, part of the OWASP Vicnum Project",PHP,6,6,0,2016-05-23T00:15:02Z,2025-05-04T15:42:54Z
+threat-model-cookbook,This project is about creating and publishing threat model examples.,Python,434,70,6,2016-06-02T13:24:11Z,2026-11-10T07:13:12Z
+Maturity-Models-UI,UI for the Maturity-Models project,CoffeeScript,7,4,2,2016-06-08T14:55:56Z,2025-04-11T22:18:14Z
+OWASPBugBounty,This is a container of web applications that work with OWASP Bug Bounty for Projects,Java,34,27,4,2016-06-21T03:44:33Z,2026-01-07T17:12:08Z
+OWASPWebGoatPHP,A deliberately vulnerable web application for learning web application security.,PHP,170,250,6,2016-06-21T19:32:19Z,2026-12-17T14:08:20Z
+AppSecEurope2017,,,13,5,0,2016-06-23T06:53:12Z,2025-04-11T21:18:53Z
+OWASP-Learning-Gateway,OWASP Learning Gateway Project,HTML,14,7,0,2016-06-23T18:22:48Z,2023-04-18T15:10:56Z
+Maturity-Models-API,Repo to hold the API backend files for the Maturity-Models project,CoffeeScript,3,4,1,2016-07-11T10:32:27Z,2025-04-11T21:17:44Z
+QRLJacking, QRLJacking or Quick Response Code Login Jacking is a simple-but-nasty attack vector affecting all the applications that relays on “Login with QR code” feature as a secure way to login into accounts which aims for hijacking users session by attackers.,Python,1597,668,71,2016-07-11T23:00:06Z,2026-12-17T22:58:36Z
+MASTG-Hacking-Playground,,Java,712,177,10,2016-07-21T02:43:19Z,2026-12-16T12:58:28Z
+SAMM-TOOL,,C#,14,12,1,2016-07-28T14:49:16Z,2026-09-20T22:55:19Z
+Top10,Official OWASP Top 10 Document Repository,HTML,6756,1201,81,2016-08-30T15:46:11Z,2026-12-18T13:29:28Z
+joomscan,OWASP Joomla Vulnerability Scanner Project https://www.secologist.com/,Raku,1205,251,24,2016-09-01T09:06:17Z,2026-12-15T11:29:58Z
+masvs,The OWASP MASVS (Mobile Application Security Verification Standard) is the industry standard for mobile app security.,Python,2498,768,3,2016-09-08T06:17:30Z,2026-12-18T09:31:30Z
+igoat,OWASP iGoat - A Learning Tool for iOS App Pentesting and Security by Swaroop Yermalkar,C,461,111,4,2016-09-14T17:36:11Z,2026-11-27T01:50:33Z
+Maturity-Models-OwaspSAMM,Repo for OwaspSAMM Maturity Model's data (imported as a submodule by the Maturity-Models project),,9,6,2,2016-09-16T18:11:36Z,2023-04-19T13:23:55Z
+mastg,"The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS.",Python,13413,2875,268,2016-09-30T08:22:29Z,2026-12-17T14:20:59Z
+owasp-summit-2017,Content for OWASP Summit 2017 site,CSS,129,214,16,2016-10-28T11:17:00Z,2025-11-02T05:46:31Z
+VirtualVillage,"Owasp Virtual Village will provide users with access to numerous operating systems Desktop as well as Servers. They will be able to create custom apps for other owasp projects they will also be able to request test environments , or honey pots , etc.",,7,4,6,2017-03-30T20:42:42Z,2026-08-25T02:17:48Z
+Go-SCP,Golang Secure Coding Practices guide,Go,5305,409,31,2017-04-03T12:16:29Z,2026-12-17T23:15:43Z
+Maturity-Models-OWASP-ASVS,Repository is based on OWASP Application Security Verification Standard 3.1,,7,4,0,2017-04-11T11:23:24Z,2025-04-12T16:34:09Z
+Nettacker,Automated Penetration Testing Framework - Open-Source Vulnerability Scanner - Vulnerability Management,Python,5821,1306,388,2017-04-21T12:14:35Z,2026-12-18T12:21:40Z
+appsec-template,Jekyll web site template for OWASP AppSec conference web sites,HTML,5,4,0,2017-05-07T21:40:14Z,2023-03-04T12:35:22Z
+AppSecEurope2018,The AppSec Europe 2018 website,CSS,7,12,2,2017-05-12T06:31:54Z,2023-02-11T20:09:44Z
+wstg,The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.,CSS,10704,1785,14,2017-05-14T23:20:40Z,2026-12-18T13:58:43Z
+owasp-summit-2017-site,Site pages for the owasp-summit-2017,HTML,1,1,1,2017-06-03T06:00:07Z,2025-04-11T22:15:41Z
+github-template,Templates recommended for GitHub repositories of OWASP projects,,3,5,0,2017-06-06T06:55:36Z,2023-08-22T00:24:51Z
+Threat-Modeling-Templates,,,0,0,0,2017-06-13T20:05:02Z,2025-04-11T22:15:02Z
+Threat-Modeling-Lightweight-Process,,,2,2,0,2017-06-13T20:06:28Z,2025-04-11T22:13:40Z
+Threat-Modeling-Cheat-Sheets,,,4,0,0,2017-06-13T20:08:27Z,2025-04-11T22:13:15Z
+Threat-Modeling-Tools,,,4,0,0,2017-06-13T20:08:57Z,2025-04-11T21:39:41Z
+owasp-summit-2017-Outcomes,owasp summit 2017 Outcomes,,4,3,0,2017-06-16T09:05:58Z,2025-04-11T21:37:53Z
+sonarqube,OWASP SonarQube Project,Dockerfile,111,59,8,2017-06-27T12:50:47Z,2026-11-13T05:35:16Z
+german-owasp-day,German OWASP Day conference site & presentation archive,HTML,24,19,5,2017-07-04T12:57:13Z,2026-09-27T15:06:43Z
+AppSec-Israel-2017,,CSS,1,4,0,2017-08-06T20:50:07Z,2025-04-12T16:12:07Z
+SecureCodingDojo,The Secure Coding Dojo is a platform for delivering secure coding knowledge.,PHP,617,163,13,2017-08-22T16:07:57Z,2026-12-17T19:20:47Z
+owasp-avatao,OWASP created challenges to run on the OpenSource Avatao engine,,3,0,0,2017-08-31T17:42:51Z,2025-04-11T22:17:53Z
+off,OWASP Findings Format,Python,19,6,3,2017-09-14T13:31:47Z,2026-01-03T06:33:24Z
+Application-Security-Guide-For-CISOs-Project-v2,"Among application security stakeholders, Chief Information Security Officers (CISOs),are responsible for application security from governance, compliance and risk perspectives. The Application Security Guide For CISOs seeks to help CISOs manage application security programs according to their own roles, responsibilities, perspectives and needs. Application security best practices and OWASP resources are referenced throughout the guide",,4,0,0,2017-09-19T20:27:43Z,2025-09-18T15:53:15Z
+Threat-Model-Project," To be the source of all information threat model related including but not limited to cheat sheets, examples, new techniques and processes",,2,0,0,2017-09-22T13:31:02Z,2025-04-11T22:16:40Z
+Vulnerability-Reporting-Project,,,1,0,0,2017-09-29T17:59:43Z,2025-04-12T16:06:18Z
+url-classifier,Declarative syntax for defining sets of URLs.  No need for error-prone regexs.,Java,20,5,1,2017-10-06T03:26:17Z,2026-10-14T08:53:34Z
+AppSec-Designer-Rule-Sets-for-Threat-Countermeasures-and-Security-Functional-Requirements,"The most overtly detailed security blueprint you will ever need.  Develop rule sets for use by Neo4j, AppSec Designer (TM), and any other tool choosing to use them, to define threat countermeasures and their related security functional component requirements.",Shell,11,2,0,2017-10-29T21:20:00Z,2025-04-12T16:04:00Z
