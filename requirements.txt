@@ -1,6 +1,6 @@
-streamlit
-pandas
-requests
-bcrypt
-openai
-pytest
+streamlit==1.67.0
+pandas==3.1.1
+requests==2.34.2
+bcrypt==5.0.0
+openai==3.49.0
+pytest==9.2.0

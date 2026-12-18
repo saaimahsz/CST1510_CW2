@@ -8,7 +8,7 @@ Run it: streamlit run main.py
 import streamlit as st
 
 from app_model.db import connect_database
-from app_model.schema import create_user_table
+from app_model.initialise import initialise_database
 from app_model.session import init_session, log_in, log_out
 from app_model.users import get_user, login_user, register_user
 
@@ -18,7 +18,15 @@ st.set_page_config(page_title="CST1510 Data App", layout="wide")
 init_session()
 
 conn = connect_database()
-create_user_table(conn)
+
+try:
+    initialise_database(conn)
+except Exception:
+    conn.close()
+    st.error(
+        "The application database could not be initialised."
+    )
+    st.stop()
 
 st.title("CST1510 Data App")
 
@@ -30,7 +38,8 @@ if st.session_state["logged_in"]:
     )
 
     st.write(
-        "Use the menu on the left: **Data**, **Dashboard** and **Manage**."
+    "Use the menu on the left: **Data**, **Dashboard**, "
+    "**Manage** and **Ask AI**."
     )
 
     if st.button("Log out"):
